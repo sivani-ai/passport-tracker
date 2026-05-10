@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SivFly Passport Tracker</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header class="hero">
+
+    <div class="hero-content">
+
+      <h1>SivFly</h1>
+
+      <p class="subtitle">
+        Smart Passport Application Tracking System
+      </p>
+
+    </div>
+
+  </header>
+
+
+  <!-- MAIN CONTAINER -->
+
+  <main class="container">
+
+
+    <!-- TRACK CARD -->
+
+    <div class="card">
+
+      <h2>Track Passport</h2>
+
+      <input
+        type="text"
+        id="appId"
+        placeholder="Enter Application ID"
+      />
+
+      <input
+        type="date"
+        id="dob"
+      />
+
+      <div class="btn-group">
+
+        <button onclick="checkStatus()">
+          Check Status
+        </button>
+
+        <button onclick="generateID()">
+          Demo ID
+        </button>
+
+      </div>
+
+    </div>
+
+
+    <!-- STATUS CARD -->
+
+    <div class="card">
+
+      <h2>Status Dashboard</h2>
+
+      <div id="status" class="badge">
+        Waiting...
+      </div>
+
+      <p id="face"></p>
+
+      <p id="delivery"></p>
+
+
+      <h3>Application Progress</h3>
+
+      <div class="progress">
+
+        <div id="bar"></div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+
+  <!-- SCRIPT -->
+
+  <script src="app.js"></script>
+
+</body>
+
+</html>
